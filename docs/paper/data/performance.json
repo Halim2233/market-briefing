@@ -113,14 +113,20 @@
       "equity": 9758.95,
       "spy": 728.08,
       "price_time_et": "2026-12-04T16:00:00-05:00"
+    },
+    {
+      "time_et": "2026-12-08T02:20:06-05:00",
+      "equity": 9771.19,
+      "spy": 721.14,
+      "price_time_et": "2026-12-07T16:00:00-05:00"
     }
   ],
-  "cumulative_return_pct": -2.41,
-  "today_return_pct": 0.367,
+  "cumulative_return_pct": -2.288,
+  "today_return_pct": 0.125,
   "mdd_pct_snapshot_based": -4.092,
-  "spy_return_pct": -4.176,
-  "excess_vs_spy_pct": 1.766,
-  "cash_ratio_pct": 72.16,
+  "spy_return_pct": -5.089,
+  "excess_vs_spy_pct": 2.801,
+  "cash_ratio_pct": 72.07,
   "halt_buys": false,
   "note": "MDD는 mark 호출 시점 스냅샷 기준(장중 변동 미반영)"
 }
