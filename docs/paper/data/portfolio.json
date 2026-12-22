@@ -5,13 +5,13 @@
     "V": {
       "qty": 3,
       "avg_price": 425.7628,
-      "last_price": 428.21,
+      "last_price": 432.7,
       "stop": 392.0,
       "target": 455.0,
       "opened_et": "2026-11-12T03:34:16-05:00"
     }
   },
-  "total_equity": 9650.94,
+  "total_equity": 9664.41,
   "created_et": "2026-11-12T03:24:07-05:00",
   "start_date_et": "2026-11-12",
   "benchmark": {
@@ -19,9 +19,9 @@
     "start_price": 759.81,
     "start_time_et": "2026-11-11T16:00:01-05:00"
   },
-  "day_start_equity": 9637.89,
-  "day_start_date": "2026-12-18",
+  "day_start_equity": 9650.94,
+  "day_start_date": "2026-12-21",
   "halt_buys": false,
-  "last_update_et": "2026-12-18T19:55:38-05:00",
-  "last_auto_session": "2026-12-18"
+  "last_update_et": "2026-12-21T21:54:32-05:00",
+  "last_auto_session": "2026-12-21"
 }
